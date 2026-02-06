@@ -1,0 +1,11 @@
+{
+  "name": "dev-toolkit",
+  "description": "Development pipeline with specialized agents: architecture debate, full dev cycle, refactoring, UI craft, and quick bug fixes. 10 agents + 5 orchestration skills.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ITu-Dev"
+  },
+  "repository": "https://github.com/ITu-Dev/claude-dev-toolkit-plugin",
+  "homepage": "https://github.com/ITu-Dev/claude-dev-toolkit-plugin",
+  "license": "MIT"
+}

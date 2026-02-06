@@ -1,0 +1,23 @@
+{
+  "name": "dev-toolkit",
+  "owner": {
+    "name": "ITu-Dev"
+  },
+  "metadata": {
+    "description": "Development pipeline with specialized agents and orchestration skills for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dev-toolkit",
+      "source": ".",
+      "description": "10 specialized agents + 5 orchestration skills: quick-fix, dev-cycle, design-debate, refactor-cycle, ui-craft",
+      "version": "1.0.0",
+      "author": {
+        "name": "ITu-Dev"
+      },
+      "keywords": ["agents", "skills", "development", "architecture", "testing", "ui"],
+      "category": "development"
+    }
+  ]
+}
