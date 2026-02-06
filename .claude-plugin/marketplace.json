@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "dev-toolkit",
-      "source": ".",
+      "source": "./",
       "description": "10 specialized agents + 5 orchestration skills: quick-fix, dev-cycle, design-debate, refactor-cycle, ui-craft",
       "version": "1.0.0",
       "author": {
